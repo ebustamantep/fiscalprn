@@ -1,0 +1,40 @@
+# Archivo de traducción (es_ES)
+
+ModuleFiscalPrnName = Impresora Fiscal TFHKA
+ModuleFiscalPrnDesc = Integración de máquinas fiscales The Factory HKA Venezuela (Local COM y Remoto TCP/IP)
+ModuleFiscalPrnDescLong = Emite facturas fiscales SENIAT, notas de crédito, copias de auditoría, reportes X/Z y apertura de gaveta desde TakePOS y Facturación.
+
+FiscalPrnSetup = Configuración Impresora Fiscal
+Settings = Parámetros Generales
+FiscalPrnTerminals = Terminales Fiscales
+FiscalPrnSetupPage = Configuración global de conversión a Bolívares (BCV / Multimoneda) y formato de comprobantes fiscales.
+FISCALPRN_VES_CURRENCY_CODE = Código de Moneda Bolívar (VEF / VES)
+FISCALPRN_VES_CURRENCY_CODETooltip = Código en Multimoneda usado para el Bolívar (en esta instalación BCV actualiza VEF; también admite VES o VED).
+FISCALPRN_FALLBACK_VES_RATE = Tasa de Respaldo (Bs. por USD)
+FISCALPRN_FALLBACK_VES_RATETooltip = Se usa únicamente si la factura está en USD y no existe tasa vigente en Multimoneda.
+FISCALPRN_PRINT_USD_INFO_LINE = Imprimir Referencia USD y Tasa BCV en Ticket
+FISCALPRN_PRINT_USD_INFO_LINETooltip = Envía línea informativa adicional (i01) con el total referencial en USD y la tasa BCV aplicada.
+FISCALPRN_PRINT_BARCODE_ON_ITEM = Imprimir Código de Barras por Ítem
+FISCALPRN_PRINT_BARCODE_ON_ITEMTooltip = Envía el comando Y con el código EAN-13 cuando el producto lo posee.
+
+About = Acerca de
+FiscalPrnAbout = Acerca de Impresora Fiscal TFHKA
+FiscalPrnAboutPage = Módulo de integración con impresoras fiscales The Factory HKA Venezuela (Protocolo V8.5.0).
+
+FiscalPrnArea = Consola Fiscal TFHKA
+FiscalPrnConsole = Consola Fiscal (X/Z)
+FiscalPrnPrintButton = Imprimir Fiscal
+FiscalPrnReprintCopy = Copia Fiscal #%s
+FiscalPrnOpenConsole = Caja Fiscal X/Z
+FiscalPrnNumberLabel = N° Documento Fiscal
+FiscalPrnNumberHelp = Número de factura o nota de crédito asignado por la máquina fiscal
+FiscalPrnSerialLabel = Serial Máquina Fiscal
+FiscalPrnSerialHelp = Serial fiscal registrado de la impresora (ej. Z7C...)
+FiscalPrnZLabel = N° Reporte Z
+FiscalPrnStatusLabel = Estado Fiscal
+FiscalPrnTestConnection = Probar Conexión (S1 / S3 / S5)
+FiscalPrnDownloadAgent = Descargar Agente Windows POS (.zip)
+FiscalPrnReportX = Emitir Reporte X
+FiscalPrnReportZ = Emitir Cierre Diario (Reporte Z)
+FiscalPrnOpenDrawer = Abrir Gaveta
+FiscalPrnCancelOpenTx = Anular Transacción Abierta (CMD 7)

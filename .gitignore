@@ -1,0 +1,6 @@
+# Logs and temporary runtime artifacts
+*.log
+agente_fiscal.log*
+
+# Generated release archives (distributed separately in releases/)
+build/*.zip

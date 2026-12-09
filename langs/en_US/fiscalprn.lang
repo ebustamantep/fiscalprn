@@ -1,0 +1,40 @@
+# Translation file (en_US)
+
+ModuleFiscalPrnName = Fiscal Printer TFHKA
+ModuleFiscalPrnDesc = Fiscal printing integration for The Factory HKA Venezuela (Local COM & Remote TCP/IP)
+ModuleFiscalPrnDescLong = Emit SENIAT fiscal invoices, credit notes, copies, X/Z reports, and cash drawer triggers from TakePOS and Dolibarr Invoices.
+
+FiscalPrnSetup = FiscalPrn Setup
+Settings = Settings
+FiscalPrnTerminals = Fiscal Terminals
+FiscalPrnSetupPage = Global fiscal settings (Bolivar conversion, BCV integration, and ticket format).
+FISCALPRN_VES_CURRENCY_CODE = Bolivar Currency Code (VES / VEF)
+FISCALPRN_VES_CURRENCY_CODETooltip = Multicurrency ISO code representing Bolivares in Dolibarr (e.g. VEF or VES).
+FISCALPRN_FALLBACK_VES_RATE = Fallback Rate (Bs per USD)
+FISCALPRN_FALLBACK_VES_RATETooltip = Used only if the invoice is in USD and no BCV rate is found in Multicurrency.
+FISCALPRN_PRINT_USD_INFO_LINE = Print USD & BCV Rate Line on Ticket
+FISCALPRN_PRINT_USD_INFO_LINETooltip = Adds an informational line (i01) showing the reference total in USD and applied BCV rate.
+FISCALPRN_PRINT_BARCODE_ON_ITEM = Print Barcode on Each Item
+FISCALPRN_PRINT_BARCODE_ON_ITEMTooltip = Sends Y barcode command after items that have a valid EAN-13 barcode.
+
+About = About
+FiscalPrnAbout = About FiscalPrn
+FiscalPrnAboutPage = TFHKA Venezuela Fiscal Printer Integration Module for Dolibarr.
+
+FiscalPrnArea = Fiscal Console TFHKA
+FiscalPrnConsole = Fiscal Console (X/Z)
+FiscalPrnPrintButton = Imprimir Fiscal
+FiscalPrnReprintCopy = Copia Fiscal #%s
+FiscalPrnOpenConsole = Caja Fiscal X/Z
+FiscalPrnNumberLabel = N° Documento Fiscal
+FiscalPrnNumberHelp = Fiscal document number assigned by TFHKA printer
+FiscalPrnSerialLabel = Serial Máquina Fiscal
+FiscalPrnSerialHelp = Registered fiscal machine serial (e.g. Z7C...)
+FiscalPrnZLabel = N° Reporte Z
+FiscalPrnStatusLabel = Estado Fiscal
+FiscalPrnTestConnection = Probar Conexión (S1 / S3 / S5)
+FiscalPrnDownloadAgent = Descargar Agente Windows POS (.zip)
+FiscalPrnReportX = Emitir Reporte X
+FiscalPrnReportZ = Emitir Cierre Diario (Reporte Z)
+FiscalPrnOpenDrawer = Abrir Gaveta
+FiscalPrnCancelOpenTx = Anular Transacción Abierta (CMD 7)
